@@ -1,0 +1,20 @@
+// console.log("Do...while loop-Hostel Floors:");
+// let floor=1;
+// do{
+//     console.log("Hostel Floor:",floor);
+//     floor++;
+
+// }while(floor<=3)
+// console.log("Round 4.7:", Math.round(4.7));    // 5
+// console.log("Round 4.3:", Math.round(4.3));    // 4
+// console.log("Ceil 4.1:", Math.ceil(4.1));      // 5
+// console.log("Floor 4.9:", Math.floor(4.9));    // 4
+// console.log("Truncate 4.9:", Math.trunc(4.9)); // 4
+// console.log("Absolute of -25:", Math.abs(-25)); // 25
+// console.log("2^3:", Math.pow(2, 3));           // 8
+// console.log("Square root of 49:", Math.sqrt(49)); // 7
+let studentMap=new Map();
+studentMap.set("101",{name:"Deepak",dept:"CSE"});
+studentMap.set("102",{name:"Deepak",dept:"ECE"});
+studentMap.set("103",{name:"Deepak",dept:"CSE"});
+console.log("Student 101:",studentMap.get("101"));
